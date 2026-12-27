@@ -32,7 +32,7 @@ public class DateTimeHelperTest {
         String date = "2022-08-01";
         String time = "8:30";
         String result = DateTimeHelper.getFormattedTidesTime(DateTimeHelper.parseTidesTimeInCET(date, time));
-        assertEquals("9:30", result);
+        assertEquals("09:30", result);
     }
 
     @Test
@@ -48,7 +48,7 @@ public class DateTimeHelperTest {
         String date = "2022-01-01";
         String time = "8:30";
         String result = DateTimeHelper.getFormattedTidesTime(DateTimeHelper.parseTidesTimeInCET(date, time));
-        assertEquals("8:30", result);
+        assertEquals("08:30", result);
     }
 
     @Test
@@ -64,6 +64,6 @@ public class DateTimeHelperTest {
         String date = "2022-08-01";
         String time = "08:30";
         String result = DateTimeHelper.getFormattedTidesTime(DateTimeHelper.parseTidesTimeInCET(date, time));
-        assertEquals("9:30", result);
+        assertEquals("09:30", result);
     }
 }
